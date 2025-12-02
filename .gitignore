@@ -1,0 +1,6 @@
+# Local mirrors of upstream drops
+extracted/
+
+# Weekly tarball archives
+.tarball/
+tarball/
